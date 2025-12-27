@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Buttons</title>
+  <style>
+    .subscribe-button {
+      background-color: rgb(200, 0, 0);
+      color: white;
+      border: none;
+      height: 35px;
+      width: 105px;
+      border-radius: 2px;
+      cursor: pointer;
+      margin-bottom: 8px;
+      transition: opacity 0.15s;
+    }
+
+    .subscribe-button:hover {
+      opacity: 0.8;
+    }
+
+    .subscribe-button:active {
+      opacity: 0.5;
+    }
+
+    .join-button {
+      background-color: white;
+      color: rgb(41, 118, 211);
+      border-color: rgb(41, 118, 211);
+      border-style: solid;
+      border-width: 1px;
+      height: 35px;
+      width: 60px;
+      border-radius: 2px;
+      cursor: pointer;
+      margin-bottom: 8px;
+      transition: color 0.15s,
+        background-color 0.15s;
+    }
+
+    .join-button:hover {
+      color: white;
+      background-color: rgb(41, 118, 211);
+    }
+
+    .join-button:active {
+      opacity: 0.7;
+    }
+
+    .tweet-button {
+      cursor: pointer;
+      background-color: rgb(2, 158, 255);
+      color: white;
+      border: none;
+      height: 35px;
+      width: 70px;
+      border-radius: 17.5px;
+      font-weight: bold;
+      font-size: 15px;
+      margin-left: 8px;
+      margin-bottom: 8px;
+      transition: box-shadow 0.15s;
+    }
+
+    .tweet-button:hover {
+      box-shadow: 5px 5px 10px rgba(0, 0, 0, .15);
+    }
+
+    .uber-button {
+      color: white;
+      background-color: black;
+      border: none;
+      width: 110px;
+      height: 40px;
+      cursor: pointer;
+      margin-bottom: 8px;
+      transition: color 0.15s,
+        background-color 0.15s,
+        opacity 0.15s;
+
+    }
+
+    .uber-button:hover {
+      opacity: 0.8;
+    }
+
+    .uber-button:active {
+      background-color: white;
+      color: black;
+    }
+
+    .amazon-button {
+      color: black;
+      background-color: rgb(255, 216, 20);
+      border: none;
+      height: 30px;
+      width: 140px;
+      border-radius: 15px;
+      cursor: pointer;
+      margin-bottom: 8px;
+      transition: background-color 0.15s;
+    }
+
+    .amazon-button:hover {
+      background-color: rgb(245, 205, 3);
+    }
+
+    .amazon-button:active {
+      background-color: rgb(236, 201, 24);
+    }
+
+    .github-button {
+      color: white;
+      background-color: rgb(46, 164, 79);
+      border: none;
+      cursor: pointer;
+      height: 40px;
+      width: 90px;
+      border-radius: 6px;
+      font-weight: bold;
+      font-size: 15px;
+      margin-bottom: 8px;
+      transition: background-color 0.15s;
+    }
+
+    .github-button:hover {
+      background-color: rgb(27, 96, 46);
+    }
+
+    .bootstrap-get {
+      border: none;
+      color: white;
+      font-weight: bold;
+      background-color: rgb(121, 82, 179);
+      height: 40px;
+      width: 110px;
+      border-radius: 4px;
+      font-size: 16px;
+      cursor: pointer;
+      margin-right: 6px;
+      transition: background-color 0.15s;
+    }
+
+    .bootstrap-get:hover {
+      background-color: rgb(100, 60, 160);
+    }
+
+    .bootstrap-get:active {
+      background-color: rgb(121, 82, 179);
+    }
+
+    .bootstrap-download {
+      color: rgb(108, 117, 125);
+      background-color: white;
+      height: 40px;
+      width: 100px;
+      border-radius: 4px;
+      font-weight: bold;
+      border-color: rgb(108, 117, 125);
+      border-width: 1px;
+      border-style: solid;
+      cursor: pointer;
+      transition: color 0.15s,
+        background-color 0.15s;
+    }
+
+    .bootstrap-download:hover {
+      color: white;
+      background-color: rgb(108, 117, 125);
+    }
+
+    .bootstrap-download:active {
+      background-color: white;
+      color: rgb(108, 117, 125);
+    }
+
+    .link-apply {
+      color: white;
+      background-color: rgb(10, 102, 194);
+      border: none;
+      height: 40px;
+      width: 240px;
+      font-weight: bold;
+      font-size: 15px;
+      border-radius: 20px;
+      cursor: pointer;
+      margin-right: 8px;
+      transition: box-shadow 0.15s;
+    }
+
+    .link-apply:hover {
+      box-shadow: 5px 5px 10px rgba(0, 0, 0, .15);
+    }
+
+    .link-save {
+      color: rgb(10, 102, 194);
+      border-color: rgb(10, 102, 194);
+      background-color: white;
+      font-weight: bold;
+      font-size: 15px;
+      height: 40px;
+      width: 80px;
+      border-radius: 20px;
+      cursor: pointer;
+      border-width: 1px;
+      border-style: solid;
+      transition: color 0.15s,
+        background-color 0.15s;
+    }
+
+    .link-save:hover {
+      color: white;
+      background-color: rgb(10, 102, 194);
+    }
+
+    .link-save:active {
+      color: rgb(10, 102, 194);
+      background-color: white;
+    }
+
+    .back-amze {
+      color: rgb(0, 113, 133);
+    }
+
+    .back-amze:hover {
+      color: rgb(56, 56, 156);
+    }
+
+    .nike {
+      color: black;
+      font-weight: bold;
+      font-size: 24px;
+    }
+
+    .prize {
+      color: rgb(0, 118, 0);
+      font-weight: bold;
+    }
+
+    .del {
+      color: black;
+    }
+
+    .add {
+      border: none;
+      background-color: rgb(255, 216, 20);
+      height: 30px;
+      width: 110px;
+      cursor: pointer;
+      border-radius: 15px;
+      margin-right: 8px;
+      transition: background-color 0.15s;
+    }
+
+    .add:hover {
+      background-color: rgb(245, 205, 3);
+    }
+
+    .add:active {
+      background-color: rgb(255, 216, 20)
+    }
+
+    .buy {
+      border: none;
+      background-color: rgb(255, 164, 28);
+      height: 30px;
+      width: 110px;
+      border-radius: 15px;
+      cursor: pointer;
+      transition: box-shadow 0.15s;
+    }
+
+    .buy:hover {
+      box-shadow: 5px 5px 10px rgba(0, 0, 0, .15);
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Buttons</h1>
+  <h2>This is a demo webpage for showcasing different types of buttons using transition.</h2><br>
+  <button class="subscribe-button">
+    SUBSCRIBE
+  </button><br><br>
+  <button class="join-button">
+    JOIN
+  </button>
+  <button class="tweet-button">
+    Tweet
+  </button><br><br>
+  <button class="uber-button">
+    Request now
+  </button><br><br>
+  <button class="amazon-button">
+    Add to Cart
+  </button><br><br>
+  <button class="github-button">
+    Sign up
+  </button><br><br>
+  <button class="bootstrap-get">
+    Get started
+  </button>
+  <button class="bootstrap-download">
+    Download
+  </button><br><br>
+  <button class="link-apply">
+    Apply on company website
+  </button>
+  <button class="link-save">
+    Save
+  </button>
+  <br><br><br>
+  <a href="https://www.amzon.com" class="back-amze" target="_blank">
+    Back to Amazon
+  </a>
+  <p class="nike">
+    Nike Black Running Shoes</p>
+  <p class="prize">
+    $39 - in stock.</p>
+  <p class="del">
+    Free delivery tomorrow.
+  </p>
+  <button class="add">
+    Add to Cart
+  </button>
+  <button class="buy">
+    Buy now
+  </button>
+</body>
+
+</html>
